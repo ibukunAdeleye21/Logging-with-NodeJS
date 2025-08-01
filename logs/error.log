@@ -1,0 +1,7 @@
+[2025-08-01 10:12:37] ERROR: Error getting user with id 688c841c5b7f500bfeebf9a2: mongoose is not defined
+[2025-08-01 15:49:39] ERROR: Error creating post: postModel is not a constructor
+[2025-08-01 15:54:24] ERROR: Error creating post: Cannot convert object to primitive value
+[2025-08-01 15:54:52] ERROR: Error creating post: Cannot convert object to primitive value
+[2025-08-01 15:55:44] ERROR: Error creating post: Cannot convert object to primitive value
+[2025-08-01 15:56:30] ERROR: Error creating post: Cannot convert object to primitive value
+[2025-08-01 15:57:09] ERROR: Error creating post: Cannot convert object to primitive value
